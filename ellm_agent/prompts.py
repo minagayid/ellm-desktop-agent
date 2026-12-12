@@ -89,4 +89,6 @@ def parse_action(text: str) -> dict[str, Any]:
         raise ValueError(f"invalid arguments for {action}")
     if not all(isinstance(value, str) for value in arguments.values()):
         raise ValueError(f"all {action} arguments must be strings")
+    if action == "ask_user" and not arguments["question"].strip():
+        raise ValueError("clarification question must not be blank")
     return {"action": action, "arguments": arguments}
