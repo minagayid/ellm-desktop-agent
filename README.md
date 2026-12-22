@@ -1,5 +1,7 @@
 # ELLM Desktop Agent
 
+[Run the assistant](#run) · [Read model limits](#model-limits) · [Configure commands](#configure-named-commands)
+
 A local, text-first assistant for everyday device work: open folders and documents, find and read files, summarize material, draft or update text files, and run named commands you have explicitly added to its local allowlist.
 
 The runtime uses your Hugging Face adapter, `minagayid/ELLM`, on its SmolLM2-135M-Instruct base as the planner. It does not call a hosted inference API. The first run downloads the public adapter and base checkpoint to the local Hugging Face cache. The project also includes a local LoRA fine-tuning path for bilingual English/Arabic task routing.
