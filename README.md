@@ -6,6 +6,10 @@ A local, text-first assistant for everyday device work: open folders and documen
 
 The runtime uses your Hugging Face adapter, `minagayid/ELLM`, on its SmolLM2-135M-Instruct base as the planner. It does not call a hosted inference API. The first run downloads the public adapter and base checkpoint to the local Hugging Face cache. The project also includes a local LoRA fine-tuning path for bilingual English/Arabic task routing.
 
+![ELLM Desktop Agent quick reference showing how to check a summary](docs/previews/quick-reference.jpg)
+
+*Quick reference · Save [the interactive guide](docs/previews/guide.html) and open it locally to copy the example. Follow the setup steps below first.*
+
 ## Check a summary against its source
 
 ```mermaid
