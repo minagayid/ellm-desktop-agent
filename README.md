@@ -6,6 +6,18 @@ A local, text-first assistant for everyday device work: open folders and documen
 
 The runtime uses your Hugging Face adapter, `minagayid/ELLM`, on its SmolLM2-135M-Instruct base as the planner. It does not call a hosted inference API. The first run downloads the public adapter and base checkpoint to the local Hugging Face cache. The project also includes a local LoRA fine-tuning path for bilingual English/Arabic task routing.
 
+## Check a summary against its source
+
+```mermaid
+flowchart LR
+    A["Demo folder"] --> B["File search"] --> C["Source text"]
+    C --> D["Summary"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Create a disposable workspace containing `meeting.txt` with the sentence “Review moved to Thursday.” Start the agent there and ask it to find and summarize the file. Check that the day is preserved before trying longer documents.
+
 ## What this version does
 
 - Uses ELLM to choose one structured action at a time, observe its result, then plan the next step.
