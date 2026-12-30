@@ -52,7 +52,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 ./install.ps1
 ```
 
-To enable PDF and Word document extraction, install the optional readers:
+`install.ps1` already installs the PDF and Word readers through the `documents` extra. If you created the virtual environment manually, install the project with those readers using this command.
 
 ```powershell
 ./.venv/Scripts/python.exe -m pip install -e '.[documents]'
